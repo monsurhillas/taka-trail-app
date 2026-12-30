@@ -12,11 +12,17 @@ Android 6.0 or newer.
 2. Open the file and allow the install if Android asks.
 3. If Android blocks SMS access, go to **Settings → Apps → Taka Trail → ⋮ → Allow restricted settings**, then try again.
 
+### Updates
+
+When a new version is ready, the app offers it when you open it. Tap **Update**. The first time, Android asks you to allow installs from Taka Trail.
+
+If you have version 1.0.0, install the new version from this page once. After that the app updates itself, and your settings are kept.
+
 ### What it does
 
 - **Balance:** your total, and the balance of each bank and wallet.
 - **Ledger:** how each month went from its opening to its closing balance, with every transaction categorised. Money that no message explains is shown as "No message found", so you can check your statement.
-- **Privacy:** the app reads your messages on your phone and has no internet permission, so it cannot send them anywhere.
+- **Privacy:** your messages are read on your phone and are never sent anywhere. The app uses the internet only to check this page for a new version.
 
 ### Good to know
 
